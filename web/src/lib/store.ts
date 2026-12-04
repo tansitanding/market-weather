@@ -115,6 +115,8 @@ export class SnapshotStore {
         this.state.pending = incoming;
         this.state.note = "发现新资料，点击后查看";
       } else this.save(incoming);
+      if (response.headers.get("X-Snapshot-Fallback") === "true")
+        this.state.note = "主数据通道暂不可用，已检查备用快照；请留意资料时间。";
       this.state.checkedAt = new Date().toISOString();
     } catch (e) {
       this.state.error = controller.signal.aborted

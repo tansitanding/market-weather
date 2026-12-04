@@ -19,14 +19,7 @@ import {
   watchReview,
   type JournalEntry,
 } from "./lib/journal.ts";
-import {
-  collectionWorkflow,
-  fineGrainedTokens,
-  isCollectionToken,
-  dispatchCollection,
-  collectionRunURL,
-  collectionStatus,
-} from "./lib/collection.ts";
+import { snapshotFetcher } from "./lib/snapshot-fetch.ts";
 import { SnapshotStore } from "./lib/store.ts";
 import {
   escapeHTML as e,
@@ -54,8 +47,10 @@ const dataURL = new URL(
 const store = new SnapshotStore(
   dataURL,
   cache,
-  fetch,
-  12000,
+  snapshotFetcher(import.meta.env.DEV ? [dataURL] : [
+    "https://raw.githubusercontent.com/tansitanding/market-weather/state/latest.json", dataURL,
+  ]),
+  20000,
   "market-weather:snapshot:v1:" + new URL(dataURL).pathname,
 );
 let hash = location.hash;
@@ -64,14 +59,6 @@ let selectedIndustryDate = "";
 let newsCount = 10;
 let newsMode: "important" | "recent" = "important";
 let newsFilter = "all";
-let refreshing = false;
-let refreshMessage = "";
-let activeRun: number | null = null;
-let lastRun: number | null = null;
-let pollTimer = 0;
-let authorization: string | null = null;
-let authorizationTimer = 0;
-let trackedUntil = 0;
 let journal = readJournal(cache);
 let journalEditing: JournalEntry | "new" | null = null;
 let journalDraft: Omit<JournalEntry, "id" | "date"> | null = null;
@@ -951,7 +938,7 @@ function render(preserve = true) {
     content =
       heading("NOT FOUND", "页面不存在") +
       '<a class="section-link" href="#/">返回市场总览</a>';
-  app.innerHTML = `<a class="skip-link" href="#main-content">跳到主要内容</a><div class="app-shell"><header><a class="brand" href="#/" aria-label="股市气象站首页"><span aria-hidden="true">◒</span><div><b>股市气象站</b><small>最新资料 · 公开阅读</small></div></a><button type="button" id="refresh-data" class="refresh" data-action="refresh" ${refreshing || activeRun ? "disabled" : ""}>${refreshing ? "启动中…" : activeRun ? "采集中…" : "刷新数据"}</button></header>${banner}<main id="main-content" tabindex="-1"><div class="snapshot-meta">${snapshot ? `<span>上次发布 ${e(timeLabel(snapshot.published_at))} 北京时间</span><small>${state.fromCache ? "本机缓存 · " : ""}交易日 08:45 / 11:45 / 17:30 采集</small>${state.checkedAt ? `<small>最近检查 ${e(timeLabel(state.checkedAt))} 北京时间</small>` : ""}` : state.loading ? "<span>正在读取资料快照</span>" : "<span>暂无有效资料快照</span>"}</div><div class="collection-status" role="status" ${refreshMessage ? "" : "hidden"}>${e(refreshMessage)} ${lastRun ? external(collectionRunURL(lastRun), "查看采集任务") : ""}${authorization && !refreshing ? ' <button class="text-button" data-action="forget-collection">清除本页授权</button>' : ""}</div>${content}<footer><p>行情以各市场时间为准 · 无需登录阅读</p></footer></main>${nav()}</div>`;
+  app.innerHTML = `<a class="skip-link" href="#main-content">跳到主要内容</a><div class="app-shell"><header><a class="brand" href="#/" aria-label="股市气象站首页"><span aria-hidden="true">◒</span><div><b>股市气象站</b><small>最新资料 · 公开阅读</small></div></a><button type="button" id="refresh-data" class="refresh" data-action="refresh" ${state.loading ? "disabled" : ""}>${state.loading ? "读取中…" : "刷新数据"}</button></header>${banner}<main id="main-content" tabindex="-1"><div class="snapshot-meta">${snapshot ? `<span>上次发布 ${e(timeLabel(snapshot.published_at))} 北京时间</span><small>${state.fromCache ? "本机缓存 · " : ""}本机定时采集 08:45 / 11:45 / 17:30 · 页面每2分钟检查</small>${state.checkedAt ? `<small>最近检查 ${e(timeLabel(state.checkedAt))} 北京时间</small>` : ""}` : state.loading ? "<span>正在读取资料快照</span>" : "<span>暂无有效资料快照</span>"}</div>${content}<footer><p>行情以各市场时间为准 · 无需登录阅读</p></footer></main>${nav()}</div>`;
 
   document.title =
     (route.page === "industry"
@@ -971,139 +958,9 @@ function render(preserve = true) {
       document.getElementById(focused)?.focus({ preventScroll: true });
   });
 }
-const collectionDialog = document.createElement("dialog");
-collectionDialog.className = "collection-dialog";
-collectionDialog.setAttribute("aria-labelledby", "collection-title");
-collectionDialog.innerHTML = `<form id="collection-form">
-  <h2 id="collection-title">授权并启动采集</h2>
-  <p>用 GitHub 细粒度令牌授予 <code>tansitanding/market-weather</code> 的 Actions 读写权限。请只选择这个仓库和短有效期。</p>
-  <p class="caption">令牌只发送给 GitHub API，在本页内存最多保留 30 分钟。关闭或重载页面即清除。</p>
-  <label>GitHub 细粒度令牌<input id="collection-token" type="password" autocomplete="off" required maxlength="261" spellcheck="false"></label>
-  <p id="collection-error" role="alert"></p>
-  <div class="journal-actions"><button class="primary" type="submit">启动采集</button><button class="text-button" id="cancel-collection" type="button">取消</button></div>
-  <p>${external(fineGrainedTokens, "创建细粒度令牌")} · ${external(collectionWorkflow, "在 GitHub 手动运行")}</p>
-  </form>`;
-document.body.append(collectionDialog);
-window.addEventListener("pagehide", () => {
-  tokenInput.value = "";
-  clearAuthorization();
-});
-const collectionForm = collectionDialog.querySelector<HTMLFormElement>("form")!;
-const tokenInput = collectionDialog.querySelector<HTMLInputElement>("input")!;
-const tokenError =
-  collectionDialog.querySelector<HTMLElement>("#collection-error")!;
-function clearAuthorization() {
-  authorization = null;
-  window.clearTimeout(authorizationTimer);
-}
-collectionDialog.addEventListener("close", () => {
-  tokenInput.value = "";
-  tokenError.textContent = "";
-  document.getElementById("refresh-data")?.focus({ preventScroll: true });
-});
-collectionDialog
-  .querySelector("#cancel-collection")
-  ?.addEventListener("click", () => collectionDialog.close());
-collectionForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const token = tokenInput.value.trim();
-  if (!isCollectionToken(token)) {
-    tokenError.textContent = "请输入 github_pat_ 开头的细粒度令牌。";
-    return;
-  }
-  collectionDialog.close();
-  void startCollection(token);
-});
-
-function showCollectionStatus(message: string) {
-  refreshMessage = message;
-  if (!journalEditing) render();
-  else {
-    const panel = app.querySelector<HTMLElement>(".collection-status");
-    if (panel) {
-      panel.hidden = !message;
-      panel.innerHTML =
-        e(message) +
-        (lastRun
-          ? " " + external(collectionRunURL(lastRun), "查看采集任务")
-          : "");
-    }
-    const button = app.querySelector<HTMLButtonElement>("#refresh-data");
-    if (button) {
-      button.disabled = refreshing || activeRun !== null;
-      button.textContent = refreshing
-        ? "启动中…"
-        : activeRun
-          ? "采集中…"
-          : "刷新数据";
-    }
-  }
-}
-function stopCollection(message: string) {
-  activeRun = null;
-  showCollectionStatus(message);
-}
-async function checkCollection(id: number) {
-  if (activeRun !== id) return;
-  if (Date.now() >= trackedUntil) {
-    stopCollection("本页已停止自动检查。可到 GitHub 查看任务和发布结果。");
-    return;
-  }
-  try {
-    const run = await collectionStatus(id);
-    if (run.status === "completed") {
-      if (run.conclusion !== "success") {
-        stopCollection("本轮采集或发布未成功。请查看 GitHub 的任务记录。");
-        return;
-      }
-      await store.refresh();
-      if (store.state.pending) store.acceptPending();
-      if (store.state.snapshot?.collection_run_id === String(id)) {
-        stopCollection("本轮采集已发布，已载入新数据。");
-        return;
-      }
-      showCollectionStatus("GitHub 已完成，正在检查公开数据是否已同步…");
-    } else {
-      showCollectionStatus(
-        run.status === "in_progress"
-          ? "新一轮采集与发布正在运行…"
-          : "采集任务已提交，正在排队…",
-      );
-    }
-  } catch {
-    showCollectionStatus("暂时无法读取 GitHub 任务状态，稍后继续检查。");
-  }
-  pollTimer = window.setTimeout(() => void checkCollection(id), 15000);
-}
-async function startCollection(token: string) {
-  if (refreshing || activeRun) return;
-  refreshing = true;
-  lastRun = null;
-  showCollectionStatus("正在向 GitHub 提交采集请求…");
-  try {
-    const id = await dispatchCollection(token);
-    clearAuthorization();
-    authorization = token;
-    authorizationTimer = window.setTimeout(() => {
-      clearAuthorization();
-      if (!journalEditing) render();
-    }, 30 * 60_000);
-    activeRun = id;
-    lastRun = id;
-    trackedUntil = Date.now() + 30 * 60_000;
-    window.clearTimeout(pollTimer);
-    pollTimer = window.setTimeout(() => void checkCollection(id), 10000);
-    refreshMessage = "采集任务已提交，等待 GitHub 开始运行。";
-  } catch (error) {
-    clearAuthorization();
-    refreshMessage =
-      error instanceof Error && error.name === "Error"
-        ? error.message
-        : "没有收到提交结果，请先到 GitHub 核对任务，再决定是否重试。";
-  } finally {
-    refreshing = false;
-    showCollectionStatus(refreshMessage);
-  }
+async function refreshLatest() {
+  await store.refresh();
+  if (!store.state.error && !journalEditing) store.acceptPending();
 }
 app.addEventListener("click", (event) => {
   if ((event.target as HTMLElement).closest(".skip-link")) {
@@ -1127,12 +984,7 @@ app.addEventListener("click", (event) => {
       break;
     case "refresh":
       event.preventDefault();
-      if (authorization) void startCollection(authorization);
-      else if (!refreshing && !activeRun) collectionDialog.showModal();
-      break;
-    case "forget-collection":
-      clearAuthorization();
-      showCollectionStatus(refreshMessage);
+      void refreshLatest();
       break;
     case "journal-follow":
       followResearch(el.dataset.kind, el.dataset.value);
@@ -1331,6 +1183,10 @@ store.subscribe(() => {
   if (!journalEditing) render();
 });
 render(false);
-void store.refresh().then(() => {
-  if (!store.state.error) store.acceptPending();
+void refreshLatest();
+window.setInterval(() => {
+  if (document.visibilityState === "visible" && !journalEditing) void refreshLatest();
+}, 120000);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && !journalEditing) void refreshLatest();
 });

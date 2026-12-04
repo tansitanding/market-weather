@@ -23,5 +23,6 @@
   "publication_note": "Publish bounded observations, derived metrics and source links; raw responses remain local and vendor redistribution rights are not presumed.",
   "industry_definition_source": "https://www.swsresearch.com/institute_sw/allIndex/downloadCenter/industryType",
   "metrics_version": "sw31-return30-transaction-share30-5v25-v1",
-  "public_export_mode": "bounded_research_brief"
+  "public_export_mode": "bounded_research_brief",
+  "collection_runner": "codex_local"
 }
