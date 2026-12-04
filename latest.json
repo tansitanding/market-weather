@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "snapshot_id": "20261204T090618-ec94622d",
-  "started_at": "2026-12-04T09:06:18.269651+00:00",
-  "published_at": "2026-12-04T09:18:59.323595+00:00",
+  "snapshot_id": "20261204T093411-c58690b2",
+  "started_at": "2026-12-04T09:34:11.046406+00:00",
+  "published_at": "2026-12-04T09:41:01.140254+00:00",
   "trigger": "local_manual_validation",
   "timezone": "Asia/Shanghai",
   "public_access_requires_login": false,
@@ -11,7 +11,7 @@
     "industry": {
       "status": "partial",
       "source_as_of_date": "2026-12-03",
-      "collected_at": "2026-12-04T09:06:18.269651+00:00",
+      "collected_at": "2026-12-04T09:34:11.046406+00:00",
       "data": {
         "status": "partial",
         "classification": "SW2021_L1",
@@ -23,9 +23,135 @@
         "benchmark": {
           "code": "000300",
           "name": "沪深300",
-          "return_30d_pct": null
+          "return_30d_pct": 0.585561,
+          "series": [
+            {
+              "date": "2026-10-22",
+              "cumulative_return_pct": 0.0
+            },
+            {
+              "date": "2026-10-23",
+              "cumulative_return_pct": 1.71028
+            },
+            {
+              "date": "2026-10-26",
+              "cumulative_return_pct": 1.666032
+            },
+            {
+              "date": "2026-10-27",
+              "cumulative_return_pct": 0.328395
+            },
+            {
+              "date": "2026-10-28",
+              "cumulative_return_pct": 1.17863
+            },
+            {
+              "date": "2026-10-29",
+              "cumulative_return_pct": 0.137279
+            },
+            {
+              "date": "2026-10-30",
+              "cumulative_return_pct": -1.25848
+            },
+            {
+              "date": "2026-11-02",
+              "cumulative_return_pct": -0.480118
+            },
+            {
+              "date": "2026-11-03",
+              "cumulative_return_pct": -0.679385
+            },
+            {
+              "date": "2026-11-04",
+              "cumulative_return_pct": 1.611328
+            },
+            {
+              "date": "2026-11-05",
+              "cumulative_return_pct": 1.910514
+            },
+            {
+              "date": "2026-11-06",
+              "cumulative_return_pct": 0.445458
+            },
+            {
+              "date": "2026-11-09",
+              "cumulative_return_pct": 0.490821
+            },
+            {
+              "date": "2026-11-10",
+              "cumulative_return_pct": 0.565221
+            },
+            {
+              "date": "2026-11-11",
+              "cumulative_return_pct": 0.97644
+            },
+            {
+              "date": "2026-11-12",
+              "cumulative_return_pct": 0.188985
+            },
+            {
+              "date": "2026-11-13",
+              "cumulative_return_pct": -0.495677
+            },
+            {
+              "date": "2026-11-16",
+              "cumulative_return_pct": -1.399624
+            },
+            {
+              "date": "2026-11-17",
+              "cumulative_return_pct": -1.482398
+            },
+            {
+              "date": "2026-11-18",
+              "cumulative_return_pct": -1.30144
+            },
+            {
+              "date": "2026-11-19",
+              "cumulative_return_pct": -1.274857
+            },
+            {
+              "date": "2026-11-20",
+              "cumulative_return_pct": -2.024925
+            },
+            {
+              "date": "2026-11-23",
+              "cumulative_return_pct": -1.932539
+            },
+            {
+              "date": "2026-11-24",
+              "cumulative_return_pct": -1.795557
+            },
+            {
+              "date": "2026-11-25",
+              "cumulative_return_pct": -3.420487
+            },
+            {
+              "date": "2026-11-26",
+              "cumulative_return_pct": -3.363206
+            },
+            {
+              "date": "2026-11-27",
+              "cumulative_return_pct": 0.663157
+            },
+            {
+              "date": "2026-11-30",
+              "cumulative_return_pct": 1.93296
+            },
+            {
+              "date": "2026-12-01",
+              "cumulative_return_pct": 1.13894
+            },
+            {
+              "date": "2026-12-02",
+              "cumulative_return_pct": 0.985928
+            },
+            {
+              "date": "2026-12-03",
+              "cumulative_return_pct": 0.585561
+            }
+          ]
         },
-        "industry_latest_lags_benchmark": false,
+        "industry_latest_lags_benchmark": true,
         "missing_session_dates": [
           "2026-11-10",
           "2026-11-17",
@@ -52,7 +178,7 @@
             "code": "801120",
             "name": "食品饮料",
             "return_30d_pct": 9.899679,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 9.314117,
             "return_5d_pct": 2.197092,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -176,7 +302,7 @@
             "code": "801110",
             "name": "家用电器",
             "return_30d_pct": 6.334966,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 5.749405,
             "return_5d_pct": 0.866972,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -300,7 +426,7 @@
             "code": "801780",
             "name": "银行",
             "return_30d_pct": 4.442313,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 3.856751,
             "return_5d_pct": -3.050592,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -424,7 +550,7 @@
             "code": "801750",
             "name": "计算机",
             "return_30d_pct": 3.204066,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 2.618505,
             "return_5d_pct": 18.913309,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -548,7 +674,7 @@
             "code": "801170",
             "name": "交通运输",
             "return_30d_pct": 2.013144,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 1.427582,
             "return_5d_pct": 1.185859,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -672,7 +798,7 @@
             "code": "801790",
             "name": "非银金融",
             "return_30d_pct": 1.569257,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 0.983695,
             "return_5d_pct": 3.496667,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -796,7 +922,7 @@
             "code": "801130",
             "name": "纺织服饰",
             "return_30d_pct": 0.846881,
-            "excess_30d_pp": null,
+            "excess_30d_pp": 0.261319,
             "return_5d_pct": 7.408681,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -920,7 +1046,7 @@
             "code": "801210",
             "name": "社会服务",
             "return_30d_pct": 0.257985,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -0.327576,
             "return_5d_pct": 8.553396,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1044,7 +1170,7 @@
             "code": "801160",
             "name": "公用事业",
             "return_30d_pct": -0.164259,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -0.749821,
             "return_5d_pct": 1.428168,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1168,7 +1294,7 @@
             "code": "801010",
             "name": "农林牧渔",
             "return_30d_pct": -1.453899,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.03946,
             "return_5d_pct": 0.738817,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1292,7 +1418,7 @@
             "code": "801080",
             "name": "电子",
             "return_30d_pct": -1.584734,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.170296,
             "return_5d_pct": 19.421571,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1416,7 +1542,7 @@
             "code": "801890",
             "name": "机械设备",
             "return_30d_pct": -1.635932,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.221494,
             "return_5d_pct": 15.478152,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1540,7 +1666,7 @@
             "code": "801760",
             "name": "传媒",
             "return_30d_pct": -1.677493,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.263055,
             "return_5d_pct": 6.129928,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1664,7 +1790,7 @@
             "code": "801200",
             "name": "商贸零售",
             "return_30d_pct": -1.753588,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.33915,
             "return_5d_pct": 5.532361,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1788,7 +1914,7 @@
             "code": "801150",
             "name": "医药生物",
             "return_30d_pct": -1.876162,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -2.461724,
             "return_5d_pct": 5.060287,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1912,7 +2038,7 @@
             "code": "801880",
             "name": "汽车",
             "return_30d_pct": -2.929684,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -3.515246,
             "return_5d_pct": 7.229785,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2036,7 +2162,7 @@
             "code": "801030",
             "name": "基础化工",
             "return_30d_pct": -2.95644,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -3.542001,
             "return_5d_pct": 10.142265,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2160,7 +2286,7 @@
             "code": "801140",
             "name": "轻工制造",
             "return_30d_pct": -3.253342,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -3.838903,
             "return_5d_pct": 7.361942,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2284,7 +2410,7 @@
             "code": "801950",
             "name": "煤炭",
             "return_30d_pct": -3.61951,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -4.205072,
             "return_5d_pct": -2.502557,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2408,7 +2534,7 @@
             "code": "801730",
             "name": "电力设备",
             "return_30d_pct": -4.0374,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -4.622962,
             "return_5d_pct": 9.00625,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2532,7 +2658,7 @@
             "code": "801740",
             "name": "国防军工",
             "return_30d_pct": -4.548813,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -5.134375,
             "return_5d_pct": 12.092984,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2656,7 +2782,7 @@
             "code": "801960",
             "name": "石油石化",
             "return_30d_pct": -4.774736,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -5.360298,
             "return_5d_pct": 0.288934,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2780,7 +2906,7 @@
             "code": "801720",
             "name": "建筑装饰",
             "return_30d_pct": -4.960523,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -5.546085,
             "return_5d_pct": 6.286791,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2904,7 +3030,7 @@
             "code": "801970",
             "name": "环保",
             "return_30d_pct": -6.339098,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -6.92466,
             "return_5d_pct": 8.274151,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3028,7 +3154,7 @@
             "code": "801710",
             "name": "建筑材料",
             "return_30d_pct": -6.679967,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -7.265528,
             "return_5d_pct": 10.653737,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3152,7 +3278,7 @@
             "code": "801040",
             "name": "钢铁",
             "return_30d_pct": -6.780175,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -7.365737,
             "return_5d_pct": 3.360574,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3276,7 +3402,7 @@
             "code": "801180",
             "name": "房地产",
             "return_30d_pct": -6.978664,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -7.564225,
             "return_5d_pct": 8.052484,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3400,7 +3526,7 @@
             "code": "801050",
             "name": "有色金属",
             "return_30d_pct": -8.335867,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -8.921429,
             "return_5d_pct": 9.553574,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3524,7 +3650,7 @@
             "code": "801980",
             "name": "美容护理",
             "return_30d_pct": -9.287843,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -9.873404,
             "return_5d_pct": 5.148087,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3648,7 +3774,7 @@
             "code": "801230",
             "name": "综合",
             "return_30d_pct": -10.382264,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -10.967826,
             "return_5d_pct": 10.721187,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3772,7 +3898,7 @@
             "code": "801770",
             "name": "通信",
             "return_30d_pct": -10.644245,
-            "excess_30d_pp": null,
+            "excess_30d_pp": -11.229806,
             "return_5d_pct": 15.888938,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3894,166 +4020,6 @@
           }
         ],
         "daily_returns": [
-          {
-            "date": "2026-10-23",
-            "rows": [
-              {
-                "code": "801750",
-                "name": "计算机",
-                "change_pct": 4.66807
-              },
-              {
-                "code": "801760",
-                "name": "传媒",
-                "change_pct": 3.784437
-              },
-              {
-                "code": "801730",
-                "name": "电力设备",
-                "change_pct": 3.667388
-              },
-              {
-                "code": "801890",
-                "name": "机械设备",
-                "change_pct": 3.537529
-              },
-              {
-                "code": "801080",
-                "name": "电子",
-                "change_pct": 2.936296
-              },
-              {
-                "code": "801880",
-                "name": "汽车",
-                "change_pct": 2.682756
-              },
-              {
-                "code": "801200",
-                "name": "商贸零售",
-                "change_pct": 2.20775
-              },
-              {
-                "code": "801050",
-                "name": "有色金属",
-                "change_pct": 2.087675
-              },
-              {
-                "code": "801150",
-                "name": "医药生物",
-                "change_pct": 2.037155
-              },
-              {
-                "code": "801210",
-                "name": "社会服务",
-                "change_pct": 1.891242
-              },
-              {
-                "code": "801980",
-                "name": "美容护理",
-                "change_pct": 1.885578
-              },
-              {
-                "code": "801770",
-                "name": "通信",
-                "change_pct": 1.869923
-              },
-              {
-                "code": "801740",
-                "name": "国防军工",
-                "change_pct": 1.851307
-              },
-              {
-                "code": "801120",
-                "name": "食品饮料",
-                "change_pct": 1.721667
-              },
-              {
-                "code": "801030",
-                "name": "基础化工",
-                "change_pct": 1.538983
-              },
-              {
-                "code": "801790",
-                "name": "非银金融",
-                "change_pct": 1.517217
-              },
-              {
-                "code": "801130",
-                "name": "纺织服饰",
-                "change_pct": 1.396266
-              },
-              {
-                "code": "801180",
-                "name": "房地产",
-                "change_pct": 1.344964
-              },
-              {
-                "code": "801140",
-                "name": "轻工制造",
-                "change_pct": 1.171456
-              },
-              {
-                "code": "801110",
-                "name": "家用电器",
-                "change_pct": 1.153782
-              },
-              {
-                "code": "801970",
-                "name": "环保",
-                "change_pct": 1.004582
-              },
-              {
-                "code": "801230",
-                "name": "综合",
-                "change_pct": 0.687028
-              },
-              {
-                "code": "801170",
-                "name": "交通运输",
-                "change_pct": 0.534365
-              },
-              {
-                "code": "801960",
-                "name": "石油石化",
-                "change_pct": 0.459247
-              },
-              {
-                "code": "801710",
-                "name": "建筑材料",
-                "change_pct": 0.218149
-              },
-              {
-                "code": "801720",
-                "name": "建筑装饰",
-                "change_pct": 0.181178
-              },
-              {
-                "code": "801950",
-                "name": "煤炭",
-                "change_pct": 0.028404
-              },
-              {
-                "code": "801010",
-                "name": "农林牧渔",
-                "change_pct": -0.030097
-              },
-              {
-                "code": "801040",
-                "name": "钢铁",
-                "change_pct": -0.188909
-              },
-              {
-                "code": "801160",
-                "name": "公用事业",
-                "change_pct": -0.602285
-              },
-              {
-                "code": "801780",
-                "name": "银行",
-                "change_pct": -1.301238
-              }
-            ]
-          },
           {
             "date": "2026-10-26",
             "rows": [
@@ -7601,6 +7567,10 @@
                 "change_pct": -1.043877
               }
             ]
+          },
+          {
+            "date": "2026-12-04",
+            "rows": []
           }
         ],
         "recommendations": [
@@ -7616,7 +7586,7 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T09:06:18.269651+00:00",
+            "published_at": "2026-12-04T09:34:11.046406+00:00",
             "rule_version": "sector-daily-v2.0"
           },
           {
@@ -7631,7 +7601,7 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T09:06:18.269651+00:00",
+            "published_at": "2026-12-04T09:34:11.046406+00:00",
             "rule_version": "sector-daily-v2.0"
           },
           {
@@ -7646,66 +7616,72 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T09:06:18.269651+00:00",
+            "published_at": "2026-12-04T09:34:11.046406+00:00",
             "rule_version": "sector-daily-v2.0"
           }
         ],
         "recommendation_status": "sector-daily-v2.0",
         "age_calendar_days": 1,
-        "freshness": "latest_available"
+        "freshness": "lags_benchmark"
       },
       "carried_forward": false
     },
     "cn_market": {
-      "status": "stale",
-      "collected_at": "2026-12-04T01:31:19.787089+00:00",
-      "carried_forward": true,
+      "status": "succeeded",
+      "collected_at": "2026-12-04T09:34:11.046406+00:00",
+      "carried_forward": false,
       "data": {
         "benchmark": [
           {
-            "date": "2026-12-02",
-            "close": 4076.09,
-            "amount": null
+            "date": "2026-12-03",
+            "close": 4059.932,
+            "amount": null,
+            "source": "sina"
           },
           {
-            "date": "2026-12-03",
-            "close": 4059.93,
-            "amount": null
+            "date": "2026-12-04",
+            "close": 4005.791,
+            "amount": null,
+            "source": "sina"
           }
         ],
         "indices": {
           "000001": [
             {
-              "date": "2026-12-02",
-              "close": 3667.76,
-              "amount": null
+              "date": "2026-12-03",
+              "close": 3664.021,
+              "amount": null,
+              "source": "sina"
             },
             {
-              "date": "2026-12-03",
-              "close": 3664.02,
-              "amount": null
+              "date": "2026-12-04",
+              "close": 3618.689,
+              "amount": null,
+              "source": "sina"
             }
           ],
           "399006": [
             {
-              "date": "2026-12-02",
-              "close": 2484.3,
-              "amount": null
+              "date": "2026-12-03",
+              "close": 2464.506,
+              "amount": null,
+              "source": "sina"
             },
             {
-              "date": "2026-12-03",
-              "close": 2464.51,
-              "amount": null
+              "date": "2026-12-04",
+              "close": 2354.088,
+              "amount": null,
+              "source": "sina"
             }
           ]
         }
       },
-      "source_as_of_date": "2026-12-03",
-      "last_attempt_at": "2026-12-04T09:06:18.269651+00:00"
+      "source_as_of_date": "2026-12-04",
+      "explanation": "指数收盘价格使用新浪备用日线；该源不提供成交额，市场温度仍需独立核验。"
     },
     "global": {
       "status": "succeeded",
-      "collected_at": "2026-12-04T09:06:18.269651+00:00",
+      "collected_at": "2026-12-04T09:34:11.046406+00:00",
       "carried_forward": false,
       "data": [
         {
@@ -7719,11 +7695,11 @@
           "observed_at": "2026-12-04T07:00:02+00:00",
           "exchange_timezone": "Asia/Shanghai",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -1.710432,
+          "change_vs_previous_day_close_pct": -1.186732,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 2.105,
+          "age_hours": 2.569,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7738,11 +7714,11 @@
           "observed_at": "2026-12-04T07:00:00+00:00",
           "exchange_timezone": "Asia/Shanghai",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -2.422408,
+          "change_vs_previous_day_close_pct": -2.922126,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 2.105,
+          "age_hours": 2.57,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7757,11 +7733,11 @@
           "observed_at": "2026-12-04T07:00:00+00:00",
           "exchange_timezone": "Asia/Shanghai",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -0.004947,
+          "change_vs_previous_day_close_pct": -0.016238,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 2.105,
+          "age_hours": 2.57,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7769,18 +7745,18 @@
           "symbol": "CL=F",
           "name": "WTI原油期货连续",
           "asset_type": "continuous_futures",
-          "price": 83.1,
+          "price": 82.83,
           "unit": "USD",
           "currency": "USD",
           "market_date": "2026-12-04",
-          "observed_at": "2026-12-04T08:58:18+00:00",
+          "observed_at": "2026-12-04T09:26:21+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -1.4936,
+          "change_vs_previous_day_close_pct": -1.813656,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.133,
+          "age_hours": 0.131,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7788,18 +7764,18 @@
           "symbol": "DX-Y.NYB",
           "name": "美元指数",
           "asset_type": "index",
-          "price": 105.227,
+          "price": 105.23,
           "unit": "index_points",
           "currency": "USD",
           "market_date": "2026-12-04",
-          "observed_at": "2026-12-04T08:58:17+00:00",
+          "observed_at": "2026-12-04T09:26:22+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": 0.178027,
+          "change_vs_previous_day_close_pct": 0.180883,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.134,
+          "age_hours": 0.13,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7807,18 +7783,18 @@
           "symbol": "GC=F",
           "name": "黄金期货连续",
           "asset_type": "continuous_futures",
-          "price": 3663.8,
+          "price": 3659.2,
           "unit": "USD",
           "currency": "USD",
           "market_date": "2026-12-04",
-          "observed_at": "2026-12-04T08:58:16+00:00",
+          "observed_at": "2026-12-04T09:26:16+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -2.840168,
+          "change_vs_previous_day_close_pct": -2.962155,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.134,
+          "age_hours": 0.132,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7837,7 +7813,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.962,
+          "age_hours": 1.427,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7856,7 +7832,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 11.45,
+          "age_hours": 11.914,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7875,7 +7851,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 11.449,
+          "age_hours": 11.914,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7894,7 +7870,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.962,
+          "age_hours": 1.427,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7913,7 +7889,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 10.839,
+          "age_hours": 11.303,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7932,7 +7908,7 @@
           "change_bp": -5.1e-05,
           "change_unit": "bp",
           "availability": "latest_available_observation",
-          "age_hours": 13.106,
+          "age_hours": 13.571,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         }
@@ -7940,9 +7916,57 @@
     },
     "news": {
       "status": "succeeded",
-      "collected_at": "2026-12-04T09:06:18.269651+00:00",
+      "collected_at": "2026-12-04T09:34:11.046406+00:00",
       "carried_forward": false,
       "data": [
+        {
+          "event_id": "47f4814324db8ab9885d",
+          "title": "人民币对美元中间价报6.7050 创四年多新高",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742864.shtml",
+          "published_at": "2026-12-04T09:05:19+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "6c0912677e5b3b3fa518",
+          "title": "全球媒体聚焦｜外媒和机构积极评价中国经济韧性与机遇",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742843.shtml",
+          "published_at": "2026-12-04T09:04:39+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "164451c3c2eaefc218fc",
+          "title": "中小银行掀大额存单发行潮 行业竞争格局生变",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742854.shtml",
+          "published_at": "2026-12-04T08:56:04+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
         {
           "event_id": "9362f51256bd3d416b36",
           "title": "城镇燃气经营安全强制性国标发布 明年6月1日起实施",
@@ -7952,12 +7976,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "8e796f4808e8e7663df3",
@@ -7968,12 +7992,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "46ccd2ead978a1697152",
@@ -7984,12 +8008,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "40d2d6b3182e12743d2a",
@@ -8000,12 +8024,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "6f5a0f07a09cdd8ea447",
@@ -8016,12 +8040,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "ffd05d791a89bb5fe18f",
@@ -8032,12 +8056,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "18750a8c285cdda15711",
@@ -8048,12 +8072,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "3f151b4161c1161c8cb9",
@@ -8064,12 +8088,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "86f27780dc44c7a51074",
@@ -8080,12 +8104,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "2b57e0140d33eeb7ed52",
@@ -8096,12 +8120,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "164b631158c89ae33274",
@@ -8112,12 +8136,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "f365b96cf9d56d6c2583",
@@ -8128,12 +8152,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "6aca20d437003d4576bd",
@@ -8144,12 +8168,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "537b52429dcd4529b5f7",
@@ -8160,12 +8184,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "fc80398accf494893fdb",
@@ -8176,12 +8200,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "4211dc207d62a76d0fc9",
@@ -8192,12 +8216,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "6fa9196a8c570dfa18cf",
@@ -8208,12 +8232,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "e3a1422e2079197e78d5",
@@ -8224,12 +8248,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "3173e2548b83565b3da7",
@@ -8240,12 +8264,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "76b1bd3fc88bf4fdc51c",
@@ -8256,12 +8280,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "47d1ae813a123af8a25f",
@@ -8272,12 +8296,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "b88ce0a9669e54657cc7",
@@ -8288,12 +8312,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "43b6e861ba641aa00cdc",
@@ -8304,12 +8328,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "aeb27d0aa89b95263bf1",
@@ -8320,12 +8344,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "b4fabe89d1bd0c2835cb",
@@ -8336,12 +8360,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "7573765148a876070434",
@@ -8352,12 +8376,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "036ce4a2a5e250a0490d",
@@ -8368,12 +8392,12 @@
           "published_date": "2026-12-04",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
+          "related_sources": [],
           "importance_score": 0,
-          "importance_reason": null,
-          "related_sources": []
+          "importance_reason": null
         },
         {
           "event_id": "87537288e93f6d19d3d6",
@@ -9328,7 +9352,7 @@
           "published_date": "2026-12-03",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -9344,7 +9368,7 @@
           "published_date": "2026-12-03",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -10320,7 +10344,7 @@
           "published_date": "2026-12-02",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12256,7 +12280,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12272,7 +12296,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12288,7 +12312,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -13242,7 +13266,7 @@
           "published_date": "2026-11-26",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -13258,7 +13282,7 @@
           "published_date": "2026-11-26",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -13274,7 +13298,7 @@
           "published_date": "2026-11-26",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -14250,7 +14274,7 @@
           "published_date": "2026-11-25",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -16287,7 +16311,7 @@
           "published_date": "2026-11-23",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17119,7 +17143,7 @@
           "published_date": "2026-11-21",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17135,7 +17159,7 @@
           "published_date": "2026-11-21",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17151,7 +17175,7 @@
           "published_date": "2026-11-20",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17903,7 +17927,7 @@
           "published_date": "2026-11-20",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17919,7 +17943,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17935,7 +17959,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17951,7 +17975,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17967,7 +17991,7 @@
           "published_date": "2026-11-19",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17983,7 +18007,7 @@
           "published_date": "2026-11-18",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17999,7 +18023,7 @@
           "published_date": "2026-11-14",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18015,7 +18039,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18031,7 +18055,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18047,7 +18071,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18063,7 +18087,7 @@
           "published_date": "2026-11-13",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18079,7 +18103,7 @@
           "published_date": "2026-11-12",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18111,7 +18135,7 @@
           "published_date": "2026-11-11",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18143,7 +18167,7 @@
           "published_date": "2026-11-10",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18159,7 +18183,7 @@
           "published_date": "2026-11-06",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "collected_at": "2026-12-04T09:34:11.046406+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -18312,7 +18336,7 @@
       },
       "collected_at": "2026-12-03T11:50:03.995835+00:00",
       "carried_forward": true,
-      "last_attempt_at": "2026-12-04T09:06:18.269651+00:00"
+      "last_attempt_at": "2026-12-04T09:34:11.046406+00:00"
     },
     "macro": {
       "status": "succeeded",
@@ -18334,7 +18358,7 @@
           {
             "title": "美元指数",
             "text": "相对前一完整收盘 +0.18%",
-            "as_of": "2026-12-04T08:58:17+00:00",
+            "as_of": "2026-12-04T09:26:22+00:00",
             "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
           },
           {
@@ -18384,7 +18408,7 @@
             },
             {
               "title": "商品线索",
-              "text": "黄金 -2.84%，WTI -1.49%（2026-12-04）。金油涨跌幅差距较大，分别核查美元、避险需求及原油供需。"
+              "text": "黄金 -2.96%，WTI -1.81%（2026-12-04）。金油涨跌幅差距较大，分别核查美元、避险需求及原油供需。"
             }
           ]
         },
@@ -18409,6 +18433,22 @@
           ],
           "801780": [
             {
+              "event_id": "164451c3c2eaefc218fc",
+              "title": "中小银行掀大额存单发行潮 行业竞争格局生变",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742854.shtml",
+              "published_at": "2026-12-04T08:56:04+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
+            {
               "event_id": "2b57e0140d33eeb7ed52",
               "title": "银行冲刺“开门红”：基层为办卡“破零”努力，有人自掏腰包完成考核",
               "source": "cns",
@@ -18417,12 +18457,12 @@
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
+              "related_sources": [],
               "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
+              "importance_reason": null
             },
             {
               "event_id": "6aca20d437003d4576bd",
@@ -18433,12 +18473,12 @@
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
+              "related_sources": [],
               "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
+              "importance_reason": null
             },
             {
               "event_id": "537b52429dcd4529b5f7",
@@ -18449,12 +18489,12 @@
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
+              "related_sources": [],
               "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
+              "importance_reason": null
             },
             {
               "event_id": "fc80398accf494893fdb",
@@ -18465,28 +18505,12 @@
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
+              "related_sources": [],
               "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
-            },
-            {
-              "event_id": "6fa9196a8c570dfa18cf",
-              "title": "宁波银行连续18年获评深交所信披最高等级A级",
-              "source": "cns",
-              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742796.shtml",
-              "published_at": "2026-12-04T08:10:34+00:00",
-              "published_date": "2026-12-04",
-              "date_precision": "second",
-              "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
-              "analysis": null,
-              "dedup_method": "exact_normalized_title",
-              "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
+              "importance_reason": null
             }
           ],
           "801750": [
@@ -18531,7 +18555,7 @@
               "published_date": "2026-12-03",
               "date_precision": "day",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
               "related_sources": [],
@@ -19179,12 +19203,12 @@
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "collected_at": "2026-12-04T09:34:11.046406+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
+              "related_sources": [],
               "importance_score": 0,
-              "importance_reason": null,
-              "related_sources": []
+              "importance_reason": null
             },
             {
               "event_id": "e36f2e7f7509c28e1358",
@@ -19410,22 +19434,34 @@
         },
         "news_coverage_note": "只依据已采集公开标题，来源覆盖有限。"
       },
-      "collected_at": "2026-12-04T09:06:18.269651+00:00"
+      "collected_at": "2026-12-04T09:34:11.046406+00:00"
     },
     "observations": {
       "status": "partial",
       "data": [],
-      "collected_at": "2026-12-04T09:06:18.269651+00:00",
+      "collected_at": "2026-12-04T09:34:11.046406+00:00",
       "pool_count": 19,
       "validated_count": 0,
-      "market_gate": "unknown",
-      "explanation": "缺少完整基准日线，暂停新增个股候选。 部分成分日线未取得，仅使用通过校验的资料。"
+      "market_gate": "closed",
+      "explanation": "沪深300收盘未高于20日均线，本期不新增个股候选。 部分成分日线未取得，仅使用通过校验的资料。"
     },
     "investment": {
-      "status": "failed",
-      "error": {
-        "code": "ValueError",
-        "message": "基准收盘数据不足"
+      "status": "succeeded",
+      "data": {
+        "as_of_date": "2026-12-04",
+        "sector_date": "2026-12-03",
+        "stance": "防守观察",
+        "action": "暂缓新增方向仓位。已有持仓先复核买入理由、风险线和行业集中度。",
+        "evidence": [
+          "沪深300收盘 4005.79 点，较20日均线 4012.65 点 -0.17%。",
+          "该日缺少对齐的市场上涨广度。",
+          "2026-12-03 完整行业榜的持续强势方向：计算机、国防军工、综合。",
+          "本期符合个股筛选规则的候选 0 只。"
+        ],
+        "confirm": "关注后续完整收盘：沪深300在20日均线上方、上涨家数占比达到55%，且候选行业维持上涨并进入当日Top 10。",
+        "invalidate": "收盘再度跌破20日均线、上涨广度低于40%，或观察行业退出当日Top 10时，复核参与理由。",
+        "risk": "评价使用日终数据与固定阈值。题材轮动、跳空和来源延迟都可能影响可执行性。",
+        "rule_version": "investment-plan-v1.0"
       }
     },
     "tracking": {
@@ -19450,7 +19486,7 @@
           "note": "仅纸面模型，不代表用户成交；未模拟排队与全部滑点。"
         }
       ],
-      "collected_at": "2026-12-04T09:06:18.269651+00:00"
+      "collected_at": "2026-12-04T09:34:11.046406+00:00"
     }
   },
   "sources": {
