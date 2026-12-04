@@ -1,0 +1,16 @@
+{
+  "snapshot_id": "20261204T090618-ec94622d",
+  "published_at": "2026-12-04T09:18:59.323595+00:00",
+  "publisher": "codex_local",
+  "modules": {
+    "industry": "partial",
+    "cn_market": "stale",
+    "global": "succeeded",
+    "news": "succeeded",
+    "temperature": "stale",
+    "macro": "succeeded",
+    "observations": "partial",
+    "investment": "failed",
+    "tracking": "succeeded"
+  }
+}

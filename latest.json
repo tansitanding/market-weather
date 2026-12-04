@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "snapshot_id": "20261204T013119-55dd1013",
-  "started_at": "2026-12-04T01:31:19.787089+00:00",
-  "published_at": "2026-12-04T01:32:15.281426+00:00",
+  "snapshot_id": "20261204T090618-ec94622d",
+  "started_at": "2026-12-04T09:06:18.269651+00:00",
+  "published_at": "2026-12-04T09:18:59.323595+00:00",
   "trigger": "local_manual_validation",
   "timezone": "Asia/Shanghai",
   "public_access_requires_login": false,
@@ -11,7 +11,7 @@
     "industry": {
       "status": "partial",
       "source_as_of_date": "2026-12-03",
-      "collected_at": "2026-12-04T01:31:19.787089+00:00",
+      "collected_at": "2026-12-04T09:06:18.269651+00:00",
       "data": {
         "status": "partial",
         "classification": "SW2021_L1",
@@ -23,133 +23,7 @@
         "benchmark": {
           "code": "000300",
           "name": "沪深300",
-          "return_30d_pct": 0.585437,
-          "series": [
-            {
-              "date": "2026-10-22",
-              "cumulative_return_pct": 0.0
-            },
-            {
-              "date": "2026-10-23",
-              "cumulative_return_pct": 1.71023
-            },
-            {
-              "date": "2026-10-26",
-              "cumulative_return_pct": 1.665882
-            },
-            {
-              "date": "2026-10-27",
-              "cumulative_return_pct": 0.328271
-            },
-            {
-              "date": "2026-10-28",
-              "cumulative_return_pct": 1.178555
-            },
-            {
-              "date": "2026-10-29",
-              "cumulative_return_pct": 0.137254
-            },
-            {
-              "date": "2026-10-30",
-              "cumulative_return_pct": -1.258578
-            },
-            {
-              "date": "2026-11-02",
-              "cumulative_return_pct": -0.480143
-            },
-            {
-              "date": "2026-11-03",
-              "cumulative_return_pct": -0.679583
-            },
-            {
-              "date": "2026-11-04",
-              "cumulative_return_pct": 1.611377
-            },
-            {
-              "date": "2026-11-05",
-              "cumulative_return_pct": 1.910413
-            },
-            {
-              "date": "2026-11-06",
-              "cumulative_return_pct": 0.445457
-            },
-            {
-              "date": "2026-11-09",
-              "cumulative_return_pct": 0.490796
-            },
-            {
-              "date": "2026-11-10",
-              "cumulative_return_pct": 0.565122
-            },
-            {
-              "date": "2026-11-11",
-              "cumulative_return_pct": 0.976389
-            },
-            {
-              "date": "2026-11-12",
-              "cumulative_return_pct": 0.189035
-            },
-            {
-              "date": "2026-11-13",
-              "cumulative_return_pct": -0.495751
-            },
-            {
-              "date": "2026-11-16",
-              "cumulative_return_pct": -1.399797
-            },
-            {
-              "date": "2026-11-17",
-              "cumulative_return_pct": -1.482546
-            },
-            {
-              "date": "2026-11-18",
-              "cumulative_return_pct": -1.301439
-            },
-            {
-              "date": "2026-11-19",
-              "cumulative_return_pct": -1.27493
-            },
-            {
-              "date": "2026-11-20",
-              "cumulative_return_pct": -2.024874
-            },
-            {
-              "date": "2026-11-23",
-              "cumulative_return_pct": -1.932711
-            },
-            {
-              "date": "2026-11-24",
-              "cumulative_return_pct": -1.795704
-            },
-            {
-              "date": "2026-11-25",
-              "cumulative_return_pct": -3.420459
-            },
-            {
-              "date": "2026-11-26",
-              "cumulative_return_pct": -3.363229
-            },
-            {
-              "date": "2026-11-27",
-              "cumulative_return_pct": 0.662983
-            },
-            {
-              "date": "2026-11-30",
-              "cumulative_return_pct": 1.932958
-            },
-            {
-              "date": "2026-12-01",
-              "cumulative_return_pct": 1.138914
-            },
-            {
-              "date": "2026-12-02",
-              "cumulative_return_pct": 0.985804
-            },
-            {
-              "date": "2026-12-03",
-              "cumulative_return_pct": 0.585437
-            }
-          ]
+          "return_30d_pct": null
         },
         "industry_latest_lags_benchmark": false,
         "missing_session_dates": [
@@ -178,7 +52,7 @@
             "code": "801120",
             "name": "食品饮料",
             "return_30d_pct": 9.899679,
-            "excess_30d_pp": 9.314242,
+            "excess_30d_pp": null,
             "return_5d_pct": 2.197092,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -302,7 +176,7 @@
             "code": "801110",
             "name": "家用电器",
             "return_30d_pct": 6.334966,
-            "excess_30d_pp": 5.749529,
+            "excess_30d_pp": null,
             "return_5d_pct": 0.866972,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -426,7 +300,7 @@
             "code": "801780",
             "name": "银行",
             "return_30d_pct": 4.442313,
-            "excess_30d_pp": 3.856876,
+            "excess_30d_pp": null,
             "return_5d_pct": -3.050592,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -550,7 +424,7 @@
             "code": "801750",
             "name": "计算机",
             "return_30d_pct": 3.204066,
-            "excess_30d_pp": 2.618629,
+            "excess_30d_pp": null,
             "return_5d_pct": 18.913309,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -674,7 +548,7 @@
             "code": "801170",
             "name": "交通运输",
             "return_30d_pct": 2.013144,
-            "excess_30d_pp": 1.427706,
+            "excess_30d_pp": null,
             "return_5d_pct": 1.185859,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -798,7 +672,7 @@
             "code": "801790",
             "name": "非银金融",
             "return_30d_pct": 1.569257,
-            "excess_30d_pp": 0.98382,
+            "excess_30d_pp": null,
             "return_5d_pct": 3.496667,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -922,7 +796,7 @@
             "code": "801130",
             "name": "纺织服饰",
             "return_30d_pct": 0.846881,
-            "excess_30d_pp": 0.261444,
+            "excess_30d_pp": null,
             "return_5d_pct": 7.408681,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1046,7 +920,7 @@
             "code": "801210",
             "name": "社会服务",
             "return_30d_pct": 0.257985,
-            "excess_30d_pp": -0.327452,
+            "excess_30d_pp": null,
             "return_5d_pct": 8.553396,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1170,7 +1044,7 @@
             "code": "801160",
             "name": "公用事业",
             "return_30d_pct": -0.164259,
-            "excess_30d_pp": -0.749697,
+            "excess_30d_pp": null,
             "return_5d_pct": 1.428168,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1294,7 +1168,7 @@
             "code": "801010",
             "name": "农林牧渔",
             "return_30d_pct": -1.453899,
-            "excess_30d_pp": -2.039336,
+            "excess_30d_pp": null,
             "return_5d_pct": 0.738817,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1418,7 +1292,7 @@
             "code": "801080",
             "name": "电子",
             "return_30d_pct": -1.584734,
-            "excess_30d_pp": -2.170171,
+            "excess_30d_pp": null,
             "return_5d_pct": 19.421571,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1542,7 +1416,7 @@
             "code": "801890",
             "name": "机械设备",
             "return_30d_pct": -1.635932,
-            "excess_30d_pp": -2.22137,
+            "excess_30d_pp": null,
             "return_5d_pct": 15.478152,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1666,7 +1540,7 @@
             "code": "801760",
             "name": "传媒",
             "return_30d_pct": -1.677493,
-            "excess_30d_pp": -2.262931,
+            "excess_30d_pp": null,
             "return_5d_pct": 6.129928,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1790,7 +1664,7 @@
             "code": "801200",
             "name": "商贸零售",
             "return_30d_pct": -1.753588,
-            "excess_30d_pp": -2.339025,
+            "excess_30d_pp": null,
             "return_5d_pct": 5.532361,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -1914,7 +1788,7 @@
             "code": "801150",
             "name": "医药生物",
             "return_30d_pct": -1.876162,
-            "excess_30d_pp": -2.461599,
+            "excess_30d_pp": null,
             "return_5d_pct": 5.060287,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2038,7 +1912,7 @@
             "code": "801880",
             "name": "汽车",
             "return_30d_pct": -2.929684,
-            "excess_30d_pp": -3.515121,
+            "excess_30d_pp": null,
             "return_5d_pct": 7.229785,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2162,7 +2036,7 @@
             "code": "801030",
             "name": "基础化工",
             "return_30d_pct": -2.95644,
-            "excess_30d_pp": -3.541877,
+            "excess_30d_pp": null,
             "return_5d_pct": 10.142265,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2286,7 +2160,7 @@
             "code": "801140",
             "name": "轻工制造",
             "return_30d_pct": -3.253342,
-            "excess_30d_pp": -3.838779,
+            "excess_30d_pp": null,
             "return_5d_pct": 7.361942,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2410,7 +2284,7 @@
             "code": "801950",
             "name": "煤炭",
             "return_30d_pct": -3.61951,
-            "excess_30d_pp": -4.204947,
+            "excess_30d_pp": null,
             "return_5d_pct": -2.502557,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2534,7 +2408,7 @@
             "code": "801730",
             "name": "电力设备",
             "return_30d_pct": -4.0374,
-            "excess_30d_pp": -4.622837,
+            "excess_30d_pp": null,
             "return_5d_pct": 9.00625,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2658,7 +2532,7 @@
             "code": "801740",
             "name": "国防军工",
             "return_30d_pct": -4.548813,
-            "excess_30d_pp": -5.134251,
+            "excess_30d_pp": null,
             "return_5d_pct": 12.092984,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2782,7 +2656,7 @@
             "code": "801960",
             "name": "石油石化",
             "return_30d_pct": -4.774736,
-            "excess_30d_pp": -5.360173,
+            "excess_30d_pp": null,
             "return_5d_pct": 0.288934,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -2906,7 +2780,7 @@
             "code": "801720",
             "name": "建筑装饰",
             "return_30d_pct": -4.960523,
-            "excess_30d_pp": -5.54596,
+            "excess_30d_pp": null,
             "return_5d_pct": 6.286791,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3030,7 +2904,7 @@
             "code": "801970",
             "name": "环保",
             "return_30d_pct": -6.339098,
-            "excess_30d_pp": -6.924535,
+            "excess_30d_pp": null,
             "return_5d_pct": 8.274151,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3154,7 +3028,7 @@
             "code": "801710",
             "name": "建筑材料",
             "return_30d_pct": -6.679967,
-            "excess_30d_pp": -7.265404,
+            "excess_30d_pp": null,
             "return_5d_pct": 10.653737,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3278,7 +3152,7 @@
             "code": "801040",
             "name": "钢铁",
             "return_30d_pct": -6.780175,
-            "excess_30d_pp": -7.365612,
+            "excess_30d_pp": null,
             "return_5d_pct": 3.360574,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3402,7 +3276,7 @@
             "code": "801180",
             "name": "房地产",
             "return_30d_pct": -6.978664,
-            "excess_30d_pp": -7.564101,
+            "excess_30d_pp": null,
             "return_5d_pct": 8.052484,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3526,7 +3400,7 @@
             "code": "801050",
             "name": "有色金属",
             "return_30d_pct": -8.335867,
-            "excess_30d_pp": -8.921304,
+            "excess_30d_pp": null,
             "return_5d_pct": 9.553574,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3650,7 +3524,7 @@
             "code": "801980",
             "name": "美容护理",
             "return_30d_pct": -9.287843,
-            "excess_30d_pp": -9.87328,
+            "excess_30d_pp": null,
             "return_5d_pct": 5.148087,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3774,7 +3648,7 @@
             "code": "801230",
             "name": "综合",
             "return_30d_pct": -10.382264,
-            "excess_30d_pp": -10.967702,
+            "excess_30d_pp": null,
             "return_5d_pct": 10.721187,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -3898,7 +3772,7 @@
             "code": "801770",
             "name": "通信",
             "return_30d_pct": -10.644245,
-            "excess_30d_pp": -11.229682,
+            "excess_30d_pp": null,
             "return_5d_pct": 15.888938,
             "max_drawdown_30d_pct": null,
             "missing_session_dates": [
@@ -7742,7 +7616,7 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T01:31:19.787089+00:00",
+            "published_at": "2026-12-04T09:06:18.269651+00:00",
             "rule_version": "sector-daily-v2.0"
           },
           {
@@ -7757,7 +7631,7 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T01:31:19.787089+00:00",
+            "published_at": "2026-12-04T09:06:18.269651+00:00",
             "rule_version": "sector-daily-v2.0"
           },
           {
@@ -7772,7 +7646,7 @@
               "短期上涨可能来自行业轮动",
               "需核验成交及上涨能否扩散到成分股"
             ],
-            "published_at": "2026-12-04T01:31:19.787089+00:00",
+            "published_at": "2026-12-04T09:06:18.269651+00:00",
             "rule_version": "sector-daily-v2.0"
           }
         ],
@@ -7783,9 +7657,9 @@
       "carried_forward": false
     },
     "cn_market": {
-      "status": "succeeded",
+      "status": "stale",
       "collected_at": "2026-12-04T01:31:19.787089+00:00",
-      "carried_forward": false,
+      "carried_forward": true,
       "data": {
         "benchmark": [
           {
@@ -7826,29 +7700,30 @@
           ]
         }
       },
-      "source_as_of_date": "2026-12-03"
+      "source_as_of_date": "2026-12-03",
+      "last_attempt_at": "2026-12-04T09:06:18.269651+00:00"
     },
     "global": {
       "status": "succeeded",
-      "collected_at": "2026-12-04T01:31:19.787089+00:00",
+      "collected_at": "2026-12-04T09:06:18.269651+00:00",
       "carried_forward": false,
       "data": [
         {
           "symbol": "510300.SS",
           "name": "沪深300ETF华泰柏瑞",
           "asset_type": "equity_etf",
-          "price": 4.129,
+          "price": 4.08,
           "unit": "CNY",
           "currency": "CNY",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-03T15:00:00+08:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T07:00:02+00:00",
           "exchange_timezone": "Asia/Shanghai",
-          "source": "eastmoney",
-          "change_vs_previous_day_close_pct": -0.529993,
+          "source": "yahoo",
+          "change_vs_previous_day_close_pct": -1.710432,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 18.522,
+          "age_hours": 2.105,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7856,18 +7731,18 @@
           "symbol": "510500.SS",
           "name": "中证500ETF南方",
           "asset_type": "equity_etf",
-          "price": 6.639,
+          "price": 6.445,
           "unit": "CNY",
           "currency": "CNY",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-03T15:00:00+08:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T07:00:00+00:00",
           "exchange_timezone": "Asia/Shanghai",
-          "source": "eastmoney",
-          "change_vs_previous_day_close_pct": 0.514762,
+          "source": "yahoo",
+          "change_vs_previous_day_close_pct": -2.422408,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 18.522,
+          "age_hours": 2.105,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7875,18 +7750,18 @@
           "symbol": "511010.SS",
           "name": "国泰上证5年期国债ETF",
           "asset_type": "bond_etf",
-          "price": 141.618,
+          "price": 141.595,
           "unit": "CNY",
           "currency": "CNY",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-03T07:00:00+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T07:00:00+00:00",
           "exchange_timezone": "Asia/Shanghai",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": 0.011296,
+          "change_vs_previous_day_close_pct": -0.004947,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 18.522,
+          "age_hours": 2.105,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7894,18 +7769,18 @@
           "symbol": "CL=F",
           "name": "WTI原油期货连续",
           "asset_type": "continuous_futures",
-          "price": 84.44,
+          "price": 83.1,
           "unit": "USD",
           "currency": "USD",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-04T01:21:46+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T08:58:18+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -2.931369,
+          "change_vs_previous_day_close_pct": -1.4936,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.159,
+          "age_hours": 0.133,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7913,18 +7788,18 @@
           "symbol": "DX-Y.NYB",
           "name": "美元指数",
           "asset_type": "index",
-          "price": 105.128,
+          "price": 105.227,
           "unit": "index_points",
           "currency": "USD",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-04T01:21:49+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T08:58:17+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": 0.274708,
+          "change_vs_previous_day_close_pct": 0.178027,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.159,
+          "age_hours": 0.134,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7932,18 +7807,18 @@
           "symbol": "GC=F",
           "name": "黄金期货连续",
           "asset_type": "continuous_futures",
-          "price": 3761.1,
+          "price": 3663.8,
           "unit": "USD",
           "currency": "USD",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-04T01:21:54+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T08:58:16+00:00",
           "exchange_timezone": "America/New_York",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": 2.217693,
+          "change_vs_previous_day_close_pct": -2.840168,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 0.157,
+          "age_hours": 0.134,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7951,18 +7826,18 @@
           "symbol": "HSTECH.HK",
           "name": "恒生科技",
           "asset_type": "index",
-          "price": 3517.81,
+          "price": 3469.14,
           "unit": "index_points",
           "currency": null,
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-03T08:08:44+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T08:08:34+00:00",
           "exchange_timezone": "Asia/Hong_Kong",
           "source": "yahoo",
           "change_vs_previous_day_close_pct": null,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 17.377,
+          "age_hours": 0.962,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -7981,7 +7856,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 3.867,
+          "age_hours": 11.45,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -8000,7 +7875,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 3.866,
+          "age_hours": 11.449,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -8008,18 +7883,18 @@
           "symbol": "^HSI",
           "name": "恒生指数",
           "asset_type": "index",
-          "price": 22536.62,
+          "price": 22272.52,
           "unit": "index_points",
           "currency": "HKD",
-          "market_date": "2026-12-03",
-          "observed_at": "2026-12-03T08:08:44+00:00",
+          "market_date": "2026-12-04",
+          "observed_at": "2026-12-04T08:08:34+00:00",
           "exchange_timezone": "Asia/Hong_Kong",
           "source": "yahoo",
-          "change_vs_previous_day_close_pct": -0.559183,
+          "change_vs_previous_day_close_pct": -1.171867,
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 17.377,
+          "age_hours": 0.962,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -8038,7 +7913,7 @@
           "change_bp": null,
           "change_unit": "percent",
           "availability": "latest_available_observation",
-          "age_hours": 3.256,
+          "age_hours": 10.839,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         },
@@ -8057,7 +7932,7 @@
           "change_bp": -5.1e-05,
           "change_unit": "bp",
           "availability": "latest_available_observation",
-          "age_hours": 5.524,
+          "age_hours": 13.106,
           "is_live_guaranteed": false,
           "freshness": "latest_available"
         }
@@ -8065,9 +7940,489 @@
     },
     "news": {
       "status": "succeeded",
-      "collected_at": "2026-12-04T01:31:19.787089+00:00",
+      "collected_at": "2026-12-04T09:06:18.269651+00:00",
       "carried_forward": false,
       "data": [
+        {
+          "event_id": "9362f51256bd3d416b36",
+          "title": "城镇燃气经营安全强制性国标发布 明年6月1日起实施",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742783.shtml",
+          "published_at": "2026-12-04T08:49:02+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "8e796f4808e8e7663df3",
+          "title": "2026中韩（盐城）产业园经贸合作交流会举办",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742835.shtml",
+          "published_at": "2026-12-04T08:47:06+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "46ccd2ead978a1697152",
+          "title": "国家对涉企乱收费亮剑",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742839.shtml",
+          "published_at": "2026-12-04T08:44:28+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "40d2d6b3182e12743d2a",
+          "title": "AI服务器还在涨价 头部厂商手握数千亿元订单",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742842.shtml",
+          "published_at": "2026-12-04T08:43:19+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "6f5a0f07a09cdd8ea447",
+          "title": "涉企收费治理为扩大民间投资营造可预期环境",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742836.shtml",
+          "published_at": "2026-12-04T08:43:15+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "ffd05d791a89bb5fe18f",
+          "title": "加力发挥“国家队”稳市作用",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742838.shtml",
+          "published_at": "2026-12-04T08:40:19+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "18750a8c285cdda15711",
+          "title": "工信部：规范互联网数据中心业务计费管理工作",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742833.shtml",
+          "published_at": "2026-12-04T08:39:15+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "3f151b4161c1161c8cb9",
+          "title": "2026闽宁低空经济产业对接大会在宁夏举办",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742829.shtml",
+          "published_at": "2026-12-04T08:36:11+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "86f27780dc44c7a51074",
+          "title": "大连关区首次开展活马出口业务",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742828.shtml",
+          "published_at": "2026-12-04T08:35:25+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "2b57e0140d33eeb7ed52",
+          "title": "银行冲刺“开门红”：基层为办卡“破零”努力，有人自掏腰包完成考核",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742812.shtml",
+          "published_at": "2026-12-04T08:22:34+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "164b631158c89ae33274",
+          "title": "全球首座半潜式海上风电制氢平台进入海上部署与试验阶段",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742803.shtml",
+          "published_at": "2026-12-04T08:19:50+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "f365b96cf9d56d6c2583",
+          "title": "从“送光明”到“育队伍”，老挝眼科临床培训班顺利结业",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742802.shtml",
+          "published_at": "2026-12-04T08:16:10+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "6aca20d437003d4576bd",
+          "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
+          "published_at": "2026-12-04T08:14:04+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "537b52429dcd4529b5f7",
+          "title": "中国工商银行高质量服务中意经贸合作",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742797.shtml",
+          "published_at": "2026-12-04T08:13:22+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "fc80398accf494893fdb",
+          "title": "宁波银行连续五年荣获“上市公司董事会秘书履职评价”5A评级",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742793.shtml",
+          "published_at": "2026-12-04T08:11:56+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "4211dc207d62a76d0fc9",
+          "title": "市场监管总局：已有1.69万商家入驻全国放心消费平台",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742798.shtml",
+          "published_at": "2026-12-04T08:10:50+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "6fa9196a8c570dfa18cf",
+          "title": "宁波银行连续18年获评深交所信披最高等级A级",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742796.shtml",
+          "published_at": "2026-12-04T08:10:34+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "e3a1422e2079197e78d5",
+          "title": "海南深海科技惠企政策加码 科技创新券试点全国通兑",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742760.shtml",
+          "published_at": "2026-12-04T08:08:16+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "3173e2548b83565b3da7",
+          "title": "台账里“解题”：税惠帮科创企业轻装前行",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742759.shtml",
+          "published_at": "2026-12-04T08:07:02+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "76b1bd3fc88bf4fdc51c",
+          "title": "宁夏“以旧换新”进商圈 多重惠民政策激活冬日消费",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742781.shtml",
+          "published_at": "2026-12-04T08:04:59+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "47d1ae813a123af8a25f",
+          "title": "16个！2026年国家先进制造业集群名单公布",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742773.shtml",
+          "published_at": "2026-12-04T08:00:25+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "b88ce0a9669e54657cc7",
+          "title": "空天信息产业国际生态大会在渝开幕 七项重大成果集中亮相",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742754.shtml",
+          "published_at": "2026-12-04T07:57:45+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "43b6e861ba641aa00cdc",
+          "title": "AI驱动 互动影游赛道升温",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742721.shtml",
+          "published_at": "2026-12-04T07:56:17+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "aeb27d0aa89b95263bf1",
+          "title": "如何看待当前投资形势？",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742751.shtml",
+          "published_at": "2026-12-04T07:54:25+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "b4fabe89d1bd0c2835cb",
+          "title": "兰州中通道中期开通段12月5日零时通车",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742774.shtml",
+          "published_at": "2026-12-04T07:53:45+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "7573765148a876070434",
+          "title": "AI产业竞赛导致用电量狂飙 虚拟电厂商业价值面临重估",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742705.shtml",
+          "published_at": "2026-12-04T07:47:12+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "036ce4a2a5e250a0490d",
+          "title": "存在违规收集个人信息等行为 工信部通报34款App及SDK",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742748.shtml",
+          "published_at": "2026-12-04T07:46:02+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "87537288e93f6d19d3d6",
+          "title": "AI当起“研究员” 浙江台州医药产业踏上“智造”突围路",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742734.shtml",
+          "published_at": "2026-12-04T07:25:55+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "0621f4bff4fde21642ca",
+          "title": "第十二届四川国际旅游交易博览会开幕",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742720.shtml",
+          "published_at": "2026-12-04T07:16:41+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
+        {
+          "event_id": "cedf712c4b2cfe944bea",
+          "title": "A股收评：超5000只个股飘绿，三大指数集体收跌",
+          "source": "cns",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742717.shtml",
+          "published_at": "2026-12-04T07:11:12+00:00",
+          "published_date": "2026-12-04",
+          "date_precision": "second",
+          "event_occurred_at": null,
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
+          "analysis": null,
+          "dedup_method": "exact_normalized_title",
+          "importance_score": 0,
+          "importance_reason": null,
+          "related_sources": []
+        },
         {
           "event_id": "a58f281b698922c871df",
           "title": "浏览人次暴增100% 千亿大市场“机”会来了",
@@ -8973,7 +9328,7 @@
           "published_date": "2026-12-03",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -8989,7 +9344,7 @@
           "published_date": "2026-12-03",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -9965,7 +10320,7 @@
           "published_date": "2026-12-02",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -11901,7 +12256,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -11917,7 +12272,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -11933,7 +12288,7 @@
           "published_date": "2026-11-27",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12887,7 +13242,7 @@
           "published_date": "2026-11-26",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12903,7 +13258,7 @@
           "published_date": "2026-11-26",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -12919,7 +13274,7 @@
           "published_date": "2026-11-26",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -13895,7 +14250,7 @@
           "published_date": "2026-11-25",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -15932,7 +16287,7 @@
           "published_date": "2026-11-23",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -16764,7 +17119,7 @@
           "published_date": "2026-11-21",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -16780,7 +17135,7 @@
           "published_date": "2026-11-21",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -16796,7 +17151,7 @@
           "published_date": "2026-11-20",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17548,7 +17903,7 @@
           "published_date": "2026-11-20",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17564,7 +17919,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17580,7 +17935,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17596,7 +17951,7 @@
           "published_date": "2026-11-20",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17612,7 +17967,7 @@
           "published_date": "2026-11-19",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17628,7 +17983,7 @@
           "published_date": "2026-11-18",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17644,7 +17999,7 @@
           "published_date": "2026-11-14",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17660,7 +18015,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17676,7 +18031,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17692,7 +18047,7 @@
           "published_date": "2026-11-13",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17708,7 +18063,7 @@
           "published_date": "2026-11-13",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17724,7 +18079,7 @@
           "published_date": "2026-11-12",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17756,7 +18111,7 @@
           "published_date": "2026-11-11",
           "date_precision": "day",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17788,7 +18143,7 @@
           "published_date": "2026-11-10",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17804,7 +18159,7 @@
           "published_date": "2026-11-06",
           "date_precision": "second",
           "event_occurred_at": null,
-          "collected_at": "2026-12-04T01:31:19.787089+00:00",
+          "collected_at": "2026-12-04T09:06:18.269651+00:00",
           "analysis": null,
           "dedup_method": "exact_normalized_title",
           "related_sources": [],
@@ -17957,7 +18312,7 @@
       },
       "collected_at": "2026-12-03T11:50:03.995835+00:00",
       "carried_forward": true,
-      "last_attempt_at": "2026-12-04T01:31:19.787089+00:00"
+      "last_attempt_at": "2026-12-04T09:06:18.269651+00:00"
     },
     "macro": {
       "status": "succeeded",
@@ -17978,8 +18333,8 @@
           },
           {
             "title": "美元指数",
-            "text": "相对前一完整收盘 +0.27%",
-            "as_of": "2026-12-04T01:21:49+00:00",
+            "text": "相对前一完整收盘 +0.18%",
+            "as_of": "2026-12-04T08:58:17+00:00",
             "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
           },
           {
@@ -17992,8 +18347,8 @@
         "interpretation": "隔夜美股走强，可能改善风险偏好；不能据此认定国内相关股票必然受益。",
         "counter_evidence": "需继续验证国内成交、行业扩散与公告；新闻关联不等于已证实的利好或因果。",
         "global_review": {
-          "score": 47.0,
-          "label": "中性",
+          "score": 43.3,
+          "label": "偏冷",
           "markets": [
             {
               "name": "美股",
@@ -18006,9 +18361,9 @@
             },
             {
               "name": "港股",
-              "date": "2026-12-03",
-              "average_pct": -0.5592,
-              "score": 43.3,
+              "date": "2026-12-04",
+              "average_pct": -1.1719,
+              "score": 35.9,
               "coverage": 1,
               "expected": 2,
               "advancing": 0
@@ -18025,11 +18380,11 @@
             },
             {
               "title": "美元与利率",
-              "text": "美元指数 +0.27%（2026-12-03），美国10年期收益率 -0.0 基点（2026-12-03）。两项变化方向分化，金融条件信号不一致。"
+              "text": "美元指数 +0.18%（2026-12-04），美国10年期收益率 -0.0 基点（2026-12-03）。分别观察美元变化对非美资产、利率变化对估值的压力。"
             },
             {
               "title": "商品线索",
-              "text": "黄金 +2.22%，WTI -2.93%（2026-12-03）。金油分化，分别核查美元、避险需求及原油供需。"
+              "text": "黄金 -2.84%，WTI -1.49%（2026-12-04）。金油涨跌幅差距较大，分别核查美元、避险需求及原油供需。"
             }
           ]
         },
@@ -18054,15 +18409,15 @@
           ],
           "801780": [
             {
-              "event_id": "946afd3d77a8eb7d056f",
-              "title": "大额存单上新了 多家银行官宣开售",
+              "event_id": "2b57e0140d33eeb7ed52",
+              "title": "银行冲刺“开门红”：基层为办卡“破零”努力，有人自掏腰包完成考核",
               "source": "cns",
-              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
-              "published_at": "2026-12-03T22:49:19+00:00",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742812.shtml",
+              "published_at": "2026-12-04T08:22:34+00:00",
               "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T01:31:19.787089+00:00",
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
               "importance_score": 0,
@@ -18070,15 +18425,15 @@
               "related_sources": []
             },
             {
-              "event_id": "6c4064c86c7ff008bf6d",
-              "title": "做科创企业的长期同行者：交通银行科技金融的全周期答卷",
+              "event_id": "6aca20d437003d4576bd",
+              "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
               "source": "cns",
-              "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742044.shtml",
-              "published_at": "2026-12-03T08:20:44+00:00",
-              "published_date": "2026-12-03",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
+              "published_at": "2026-12-04T08:14:04+00:00",
+              "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-03T11:50:03.995835+00:00",
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
               "importance_score": 0,
@@ -18086,47 +18441,47 @@
               "related_sources": []
             },
             {
-              "event_id": "daff9aebd3f11ed04697",
-              "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上的致辞",
-              "source": "pbc",
-              "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
-              "published_at": null,
-              "published_date": "2026-12-03",
-              "date_precision": "day",
-              "event_occurred_at": null,
-              "collected_at": "2026-12-04T01:31:19.787089+00:00",
-              "analysis": null,
-              "dedup_method": "exact_normalized_title",
-              "related_sources": [],
-              "importance_score": 0,
-              "importance_reason": null
-            },
-            {
-              "event_id": "3937dcf130dc05195355",
-              "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
-              "source": "pbc",
-              "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
-              "published_at": null,
-              "published_date": "2026-12-03",
-              "date_precision": "day",
-              "event_occurred_at": null,
-              "collected_at": "2026-12-04T01:31:19.787089+00:00",
-              "analysis": null,
-              "dedup_method": "exact_normalized_title",
-              "related_sources": [],
-              "importance_score": 0,
-              "importance_reason": null
-            },
-            {
-              "event_id": "1059691b9f96c3576c9b",
-              "title": "招商银行连续三年居“中国年度最佳雇主”榜首",
+              "event_id": "537b52429dcd4529b5f7",
+              "title": "中国工商银行高质量服务中意经贸合作",
               "source": "cns",
-              "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741223.shtml",
-              "published_at": "2026-12-02T03:36:58+00:00",
-              "published_date": "2026-12-02",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742797.shtml",
+              "published_at": "2026-12-04T08:13:22+00:00",
+              "published_date": "2026-12-04",
               "date_precision": "second",
               "event_occurred_at": null,
-              "collected_at": "2026-12-02T07:06:24.489315+00:00",
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
+            {
+              "event_id": "fc80398accf494893fdb",
+              "title": "宁波银行连续五年荣获“上市公司董事会秘书履职评价”5A评级",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742793.shtml",
+              "published_at": "2026-12-04T08:11:56+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
+            {
+              "event_id": "6fa9196a8c570dfa18cf",
+              "title": "宁波银行连续18年获评深交所信披最高等级A级",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742796.shtml",
+              "published_at": "2026-12-04T08:10:34+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
               "importance_score": 0,
@@ -18176,7 +18531,7 @@
               "published_date": "2026-12-03",
               "date_precision": "day",
               "event_occurred_at": null,
-              "collected_at": "2026-12-04T01:31:19.787089+00:00",
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
               "analysis": null,
               "dedup_method": "exact_normalized_title",
               "related_sources": [],
@@ -18365,6 +18720,22 @@
             }
           ],
           "801210": [
+            {
+              "event_id": "0621f4bff4fde21642ca",
+              "title": "第十二届四川国际旅游交易博览会开幕",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742720.shtml",
+              "published_at": "2026-12-04T07:16:41+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
             {
               "event_id": "b668871b388eb9f8358d",
               "title": "中外旅行商携手开发内蒙古冰雪旅游市场",
@@ -18616,6 +18987,22 @@
           ],
           "801150": [
             {
+              "event_id": "87537288e93f6d19d3d6",
+              "title": "AI当起“研究员” 浙江台州医药产业踏上“智造”突围路",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742734.shtml",
+              "published_at": "2026-12-04T07:25:55+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
+            {
               "event_id": "268d0cf189a1966bddae",
               "title": "中国（新疆）—中亚中心药房助国内医药企业“走出去”",
               "source": "cns",
@@ -18783,6 +19170,22 @@
             }
           ],
           "801730": [
+            {
+              "event_id": "164b631158c89ae33274",
+              "title": "全球首座半潜式海上风电制氢平台进入海上部署与试验阶段",
+              "source": "cns",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742803.shtml",
+              "published_at": "2026-12-04T08:19:50+00:00",
+              "published_date": "2026-12-04",
+              "date_precision": "second",
+              "event_occurred_at": null,
+              "collected_at": "2026-12-04T09:06:18.269651+00:00",
+              "analysis": null,
+              "dedup_method": "exact_normalized_title",
+              "importance_score": 0,
+              "importance_reason": null,
+              "related_sources": []
+            },
             {
               "event_id": "e36f2e7f7509c28e1358",
               "title": "青藏高原首个百万千瓦气电支撑光伏项目两年发电15.79亿千瓦时",
@@ -19007,34 +19410,22 @@
         },
         "news_coverage_note": "只依据已采集公开标题，来源覆盖有限。"
       },
-      "collected_at": "2026-12-04T01:31:19.787089+00:00"
+      "collected_at": "2026-12-04T09:06:18.269651+00:00"
     },
     "observations": {
       "status": "partial",
       "data": [],
-      "collected_at": "2026-12-04T01:31:19.787089+00:00",
-      "pool_count": 0,
+      "collected_at": "2026-12-04T09:06:18.269651+00:00",
+      "pool_count": 19,
       "validated_count": 0,
-      "market_gate": "open",
-      "explanation": "仅在满足行业规则的有限成分池中筛选，允许无候选。 当前没有可验证的研究成分池。"
+      "market_gate": "unknown",
+      "explanation": "缺少完整基准日线，暂停新增个股候选。 部分成分日线未取得，仅使用通过校验的资料。"
     },
     "investment": {
-      "status": "succeeded",
-      "data": {
-        "as_of_date": "2026-12-03",
-        "sector_date": "2026-12-03",
-        "stance": "分批验证",
-        "action": "优先验证连续强势行业。等待候选满足量价触发条件，再评估分批参与。",
-        "evidence": [
-          "沪深300收盘 4059.93 点，较20日均线 4015.07 点 +1.12%。",
-          "同日上涨家数占有效报价 63.4%。",
-          "2026-12-03 完整行业榜的持续强势方向：计算机、国防军工、综合。",
-          "本期符合个股筛选规则的候选 0 只。"
-        ],
-        "confirm": "关注后续完整收盘：沪深300在20日均线上方、上涨家数占比达到55%，且候选行业维持上涨并进入当日Top 10。",
-        "invalidate": "收盘再度跌破20日均线、上涨广度低于40%，或观察行业退出当日Top 10时，复核参与理由。",
-        "risk": "评价使用日终数据与固定阈值。题材轮动、跳空和来源延迟都可能影响可执行性。",
-        "rule_version": "investment-plan-v1.0"
+      "status": "failed",
+      "error": {
+        "code": "ValueError",
+        "message": "基准收盘数据不足"
       }
     },
     "tracking": {
@@ -19059,7 +19450,7 @@
           "note": "仅纸面模型，不代表用户成交；未模拟排队与全部滑点。"
         }
       ],
-      "collected_at": "2026-12-04T01:31:19.787089+00:00"
+      "collected_at": "2026-12-04T09:06:18.269651+00:00"
     }
   },
   "sources": {
@@ -19104,7 +19495,6 @@
     "public_export_enabled": true,
     "mode": "bounded_research_brief_with_attribution"
   },
-  "collection_run_id": "47244119893",
   "publication": {
     "scope": "公开研究简报：必要的观测、衍生指标与来源链接；不提供完整原始行情下载",
     "research_only": true,
