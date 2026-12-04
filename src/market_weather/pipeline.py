@@ -113,6 +113,8 @@ def collect(root, now=None, replay=None, settings=None):
         cn_indices = {**previous_indices, **cn_indices}
         modules['cn_market'] = {'status': 'succeeded', 'collected_at': now.isoformat(), 'carried_forward': False,
                                 'data': {'benchmark': benchmark, 'indices': cn_indices}, 'source_as_of_date': benchmark[-1]['date']}
+        if benchmark[-1].get('source') == 'sina':
+            modules['cn_market']['explanation'] = '指数收盘价格使用新浪备用日线；该源不提供成交额，市场温度仍需独立核验。'
     else:
         modules['cn_market'] = {'status': 'failed', 'error': {'code': 'NO_BENCHMARK', 'message': 'no valid completed benchmark bars'}}
     modules['global'] = {'status': 'succeeded' if len(quotes) == len(GLOBAL) + len(SHANGHAI_ETFS) else ('partial' if quotes else 'failed'),

@@ -31,3 +31,7 @@ python3 scripts/refresh_local.py --trigger schedule --publish
 ## Skill
 
 维护源为 `tansitanding/skills` 的 `投资/market-weather-refresh/`。该 skill 整合合集中的来源核验、提取、研究分层和数据质量方法；本轮未接入 akshare 财务模型、xAI、FMP/13F 或 FinViz，也未改变交易研究规则。
+
+## A股价格备用源
+
+东方财富指数日线断连时，沪深300、上证及创业板价格可使用新浪日线回退；保留完整收盘限制与实际数据日期。新浪此接口没有成交额，volume 不换算为 amount，因此依赖成交额的市场温度仍可能沿用旧值。个股量价筛选仍依赖通过校验的东方财富复权日线，不以未复权或缺成交额数据顶替。单次网络超时10秒，最多尝试2次，减少不可用来源拖住整轮刷新。

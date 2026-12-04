@@ -103,7 +103,7 @@ def sw_history(fetch, code, now):
     return completed_cn(rows, now)[-180:]
 
 
-def cn_history(fetch, code, now):
+def _em_cn_history(fetch, code, now):
     params = {'secid': ('0.' if code == '399006' else '1.') + code, 'klt': 101, 'fqt': 0, 'end': '20500101',
               'lmt': 180, 'fields1': 'f1,f2,f3,f4,f5,f6', 'fields2': 'f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61'}
     data = fetch.json('em_' + code, 'https://push2his.eastmoney.com/api/qt/stock/kline/get?' + urllib.parse.urlencode(params))
@@ -115,6 +115,28 @@ def cn_history(fetch, code, now):
     if not rows:
         raise ValueError('no completed Chinese sessions')
     return rows
+
+
+def cn_history(fetch, code, now):
+    try:
+        return _em_cn_history(fetch, code, now)
+    except (RuntimeError, ValueError, KeyError, TypeError, OSError):
+        if code not in ('000001', '000300', '399006'):
+            raise
+        symbol = ('sz' if code == '399006' else 'sh') + code
+        url = ('https://quotes.sina.cn/cn/api/jsonp_v2.php/var=/'
+               'CN_MarketDataService.getKLineData?' + urllib.parse.urlencode(
+                   {'symbol': symbol, 'scale': 240, 'ma': 'no', 'datalen': 180}))
+        payload = fetch.get('sina_' + symbol, url).decode('utf-8').strip()
+        match = re.search(r'var=\((\[.*\])\);$', payload, re.S)
+        if not match:
+            raise ValueError('Sina index daily data invalid')
+        # Sina exposes volume, not monetary turnover. Do not substitute volume for amount.
+        rows = completed_cn([{'date': r['day'], 'close': r['close'], 'amount': None,
+                              'source': 'sina'} for r in json.loads(match[1])], now)
+        if len(rows) < 2:
+            raise ValueError('Sina completed index sessions insufficient')
+        return rows[-180:]
 
 
 def growth_index_history(fetch, now):

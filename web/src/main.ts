@@ -207,6 +207,7 @@ function cnRows(snapshot: Snapshot) {
   ];
   return (
     moduleNote(module, "A 股行情") +
+    (module.explanation ? `<p class="muted">${e(module.explanation)}</p>` : "") +
     `<div class="index-tiles">${rows
       .map(({ name, bars }) => {
         const close = bars?.at(-1),

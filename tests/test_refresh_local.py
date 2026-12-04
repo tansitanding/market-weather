@@ -36,3 +36,17 @@ class PublishGuardTests(unittest.TestCase):
                 snapshot[key] = value
                 with self.assertRaises(ValueError):
                     refresh.validate_public(snapshot)
+
+class IndexFallbackTests(unittest.TestCase):
+    def test_sina_index_fallback_does_not_invent_turnover(self):
+        from datetime import datetime, timezone
+        from market_weather.providers import cn_history
+        class FakeFetch:
+            def json(self, *_args): raise RuntimeError('primary disconnected')
+            def get(self, key, url):
+                return b'var=([{"day":"2026-12-02","close":"100","volume":"999"},{"day":"2026-12-03","close":"101","volume":"999"},{"day":"2026-12-04","close":"102","volume":"999"}]);'
+        rows = cn_history(FakeFetch(), '000300', datetime(2026,12,4,3,tzinfo=timezone.utc))
+        self.assertEqual(len(rows), 2)  # no unfinished intraday bar
+        self.assertEqual(rows[-1]['close'], 101)
+        self.assertEqual(rows[-1]['source'], 'sina')
+        self.assertTrue(all(r['amount'] is None for r in rows))
