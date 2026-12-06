@@ -1,3 +1,21 @@
+# Codex 本地投资研究
+
+2026-12-06 起停止网页产品路线，原网页与代码保留作为历史归档。GitHub Actions 网页部署工作流已停用，定时任务不再推送公开数据分支。
+
+主要入口为 Codex 对话及本机定时研究。在本仓库根目录执行：
+
+```sh
+python3 scripts/research_local.py --trigger schedule
+```
+
+结果保存在 `.local/research/latest.md`，历次简报位于 `.local/research/reports/`；采集快照、证据和系统纸面记录保存在 `.local/data/`。不依赖 Node、GitHub 登录或网页运行时，不上传本地研究记录。
+
+原定北京时间交易日 08:45、11:45、17:30 时段保留，电脑须开机联网且 Codex 保持运行。适用日历未知时停止并提示；来源失败或资料较旧时保留明确状态。具体模型口径未改变，财务估值、X 情绪与13F仍未接通。
+
+## 历史网页说明
+
+以下保留迁移前的说明，仅用于归档；其中网页发布与公开数据刷新操作不再是当前执行方式。
+
 # 股市气象站 Market Weather
 
 手机优先的公开市场研究工作台。访问地址：**https://tansitanding.github.io/market-weather/**。阅读无需账号，页面始终呈现最新有效资料，不按采集时点分 tab。

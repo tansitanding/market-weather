@@ -48,6 +48,9 @@ def main():
     a = p.parse_args()
     if a.publish_only and not a.publish:
         p.error('--publish-only requires --publish')
+    settings = json.loads((ROOT / 'config/settings.json').read_text())
+    if a.publish and not settings.get('website_publication_enabled', True):
+        raise ValueError('网页发布已停用，请使用 scripts/research_local.py 生成本地研究')
     from zoneinfo import ZoneInfo
     now = datetime.now(timezone.utc)
     if a.trigger == 'schedule' and not is_cn_session(now.astimezone(ZoneInfo('Asia/Shanghai')).date()):

@@ -24,5 +24,6 @@
   "industry_definition_source": "https://www.swsresearch.com/institute_sw/allIndex/downloadCenter/industryType",
   "metrics_version": "sw31-return30-transaction-share30-5v25-v1",
   "public_export_mode": "bounded_research_brief",
-  "collection_runner": "codex_local"
+  "collection_runner": "codex_local",
+  "website_publication_enabled": false
 }
